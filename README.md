@@ -43,17 +43,7 @@ Uygulama, ayrık (decoupled) **Frontend** ve **RESTful Backend** mimarisiyle bul
 
 ---
 
-## 📸 Ekran Görüntüleri
 
-*(Buraya canlı uygulamandan aldığın 3–4 ekran görüntüsünü ekleyebilirsin)*
-
-| Giriş & Kayıt Ekranı | Yönetim Paneli (Dashboard) |
-| :---: | :---: |
-| ![Giriş Ekranı](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
-
-| Padok & Ahır Krokisi | Hayvan Detay & Sağlık Kartı |
-| :---: | :---: |
-| ![Padok Krokisi](screenshots/paddock.png) | ![Hayvan Detay](screenshots/animal-detail.png) |
 
 ---
 
